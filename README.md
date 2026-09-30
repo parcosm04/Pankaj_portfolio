@@ -1,162 +1,349 @@
-Interactive PCB-Based Portfolio Platform
+<div align="center">
 
-Version: Architecture v1.0
-Author: Pankaj Pandit
-Framework: React + Vite
-Deployment: Vercel
+# ⚡ Pankaj Portfolio
 
-1. Overview
-This project is a system-architecture-driven portfolio platform designed as a simulated electronic PCB environment.
-Unlike traditional web portfolios, this platform models:
-Power distribution logic
-Signal propagation
-Processing frequency response
-Node-based routing
-State-driven rendering
-The interface behaves as a real-time embedded system simulation rather than a static website.
+### An Interactive PCB-Based Portfolio System
 
-2. Architectural Model
-2.1 Directional System Map
-                 ↑ ABOUT (Identity Layer)
+**React · Vite · JavaScript · System Simulation · Interactive UI**
 
-CONTACT  ←  CORE PROCESSOR  →  SKILLS
+<br>
 
-                 ↓ PROJECT BUS (PCB WORLD)
-Core Design Principle:
-The UI is treated as a processor-centered architecture.
-Core = Main Processing Unit
-Projects = Peripheral IC Modules
-Skills = Capability Registers
-Contact = External Communication Interface
-About = System Metadata Layer
-Navigation mimics hardware signal routing.
+<a href="https://github.com/parcosm04/Pankaj_portfolio">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-3. System Components
-3.1 Core Processor Module
-Central interactive node responsible for:
-Electron routing logic
-Power state management
-Signal calculation
-Frequency modulation
-Section state transitions
-Built using React state-driven architecture.
+<a href="https://pankaj-pandit.vercel.app">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
 
-3.2 Electron Routing Engine
-Simulates signal traversal along copper traces.
-Features:
-Arrow-key controlled routing
-Path-constrained movement
-Power-dependent enable/disable
-Smooth camera tracking
-Distance-aware signal response
+</div>
 
-3.3 Power Management Unit (PMU)
-System VCC Logic
-Condition	Behavior
-100–60%	Full performance
-60–30%	Slight dimming
-30–10%	Reduced visual intensity
-0%	System halt
+---
 
-At VCC = 0:
-Electron movement disabled
-Signal transmission halted
-Brain frequency = 0 GHz
-Recharge sequence required
-Recharge mechanism restores system state gradually.
+## 🧠 Project Concept
 
-3.4 Signal Propagation Model
-Signal strength (dBm) calculated based on:
-Distance from core
-Active routing load
-Current power state
+This is not a conventional portfolio website.
 
-States:
-Strong (-20 to -35 dBm)
-Medium (-40 to -60 dBm)
-Weak (-65 to -85 dBm)
-Infinite loss (-∞ at shutdown)
-Signal transitions are smoothed using throttled update cycles.
+The entire interface is designed as a **simulated electronic PCB system**, where portfolio sections behave like hardware modules connected through signal traces.
 
-3.5 Processing Frequency Simulation
-Brain Frequency (GHz) responds dynamically to:
-Routing intensity
-Active module load
-Low power states
-Idle: 2.8–3.0 GHz
-Active Routing: 3.1–3.8 GHz
-Shutdown: 0.00 GHz
-Represents computational abstraction layer.
+The system models:
 
-4. Project Modules (IC Implementations)
-Each project is represented as an IC node within the PCB environment.
+- ⚡ Power distribution
+- 🔌 Electron routing
+- 📡 Signal propagation
+- 🧠 Processing frequency
+- 🔄 State-driven rendering
+- 📊 Dynamic system behaviour
 
-Implemented Modules:
-RC Car — Embedded + Motor Control System
-MediMeal — Food Health Analysis Platform
-Spectrum Analyzer — Signal Processing System
-MOSFET Tester — Power Electronics Diagnostic Tool
-LiFi Communication System
-Intelligent Desktop Assistant
-Modules activate context panels upon electron routing.
+The goal is to represent **electronics and embedded-system thinking through a web interface**.
 
-5. Rendering Architecture
-5.1 Visual Design Model
-Minimal black engineering theme
-Central translucent IC
-Radial signal channels
-Particle-based energy simulation
-Controlled glow diffusion
-Symmetry-preserving layout
-No decorative noise.
-All visuals serve system metaphor.
+---
 
-6. Performance Optimization Layer
-Designed to scale across hardware capabilities.
-Automatic Degradation System
-If FPS < threshold:
-Reduce particle count
-Disable heavy glow
-Throttle state updates
-Reduce animation complexity
-Optimization Strategies
-requestAnimationFrame usage
-GPU-accelerated transforms
-Avoid layout-triggering CS
-Throttled signal/frequency updates
-Idle animation suspension
+## 🏗️ System Architecture
 
-7. Tech Stack
+<div align="center">
 
-Frontend:
-React (Component-based architecture)
-Vite (Fast build tooling)
-JavaScript ES6+
-HTML5 / CSS3
+```text
+                         ┌──────────────┐
+                         │     ABOUT    │
+                         │ Identity     │
+                         └──────┬───────┘
+                                │
+                                │
+┌──────────────┐        ┌──────▼───────┐        ┌──────────────┐
+│   CONTACT    │◄──────►│ CORE PROCESSOR│◄──────►│    SKILLS    │
+│ Communication│        │ React State  │        │ Capabilities │
+└──────────────┘        └──────┬───────┘        └──────────────┘
+                                │
+                                ▼
+                       ┌─────────────────┐
+                       │   PROJECT BUS   │
+                       │   PCB Modules   │
+                       └─────────────────┘
+````
 
-9. Design Philosophy
+</div>
 
-This platform reflects:
-Hardware-centric thinking
-Embedded systems abstraction
-Architecture-driven UI
-State-controlled behavior modeling
-Performance-conscious rendering
-The objective was to build a portfolio that demonstrates:
-Engineering thinking through interface design.
+The **Core Processor** acts as the central system node while the surrounding sections behave like interconnected modules.
 
-12. Author
-Pankaj Pandit
-Electronics & Intelligent Systems Engineer
-GitHub: https://github.com/parcosm04
-LinkedIn: https://www.linkedin.com/in/pankaj-pandit-96b952318
+---
 
-Final Note
-This project represents an intersection of:
-Electronics engineering concepts
-Control system modeling
-Frontend architectural design
-Performance-aware rendering
+# ⚙️ Core Simulation
 
-It is not a theme-based portfolio.
-It is a simulated interactive system.
+## 🔌 Electron Routing Engine
+
+The interface contains an interactive electron-routing system that simulates signal movement across PCB traces.
+
+**Behaviour**
+
+* Arrow-key controlled movement
+* Constrained routing paths
+* Distance-aware interaction
+* Power-dependent operation
+* Smooth camera tracking
+* Dynamic module activation
+
+Electron movement is therefore connected to the actual state of the simulated system rather than being purely decorative animation.
+
+---
+
+## ⚡ Power Management Unit
+
+The system maintains a virtual **VCC state** that controls overall behaviour.
+
+|    VCC    | System Behaviour         |
+| :-------: | :----------------------- |
+| `100–60%` | Full system performance  |
+|  `60–30%` | Reduced visual intensity |
+|  `30–10%` | Low-power operation      |
+|    `0%`   | System shutdown          |
+
+At `0% VCC`:
+
+```text
+Electron Movement   → Disabled
+Signal Transmission → Halted
+Brain Frequency     → 0.00 GHz
+System State        → Shutdown
+```
+
+A recharge sequence gradually restores the system state.
+
+---
+
+## 📡 Signal Propagation
+
+Signal strength is dynamically modelled using:
+
+```text
+Distance from Core
+        +
+Routing Load
+        +
+Power State
+        ↓
+Signal Strength (dBm)
+```
+
+### Signal States
+
+| Signal   |       Range      |
+| :------- | :--------------: |
+| Strong   | `-20 to -35 dBm` |
+| Medium   | `-40 to -60 dBm` |
+| Weak     | `-65 to -85 dBm` |
+| Shutdown |     `-∞ dBm`     |
+
+Signal updates are throttled to prevent unnecessary rendering overhead.
+
+---
+
+## 🧠 Processing Frequency
+
+A simulated **Brain Frequency** represents the processing load of the system.
+
+```text
+Idle             → 2.8 – 3.0 GHz
+Active Routing   → 3.1 – 3.8 GHz
+Shutdown         → 0.00 GHz
+```
+
+The frequency responds to:
+
+* Electron routing activity
+* Active module load
+* System power state
+
+This creates a visual abstraction of **dynamic computational load**.
+
+---
+
+# 🧩 Project Modules
+
+Each project is represented as an **IC module** on the PCB.
+
+<div align="center">
+
+| Module                     | Engineering Domain                     |
+| :------------------------- | :------------------------------------- |
+| 🚗 **RC Car**              | Embedded Systems · Motor Control       |
+| 🍽️ **MediMeal**           | Data Processing · Web Systems          |
+| 📊 **Spectrum Analyzer**   | DSP · Signal Processing                |
+| 🔧 **MOSFET Tester**       | Digital Electronics · Hardware Testing |
+| 💡 **Li-Fi Communication** | Optical Communication                  |
+| 🤖 **Desktop Assistant**   | Python · Automation                    |
+
+</div>
+
+Routing an electron to a module activates its corresponding information interface.
+
+---
+
+# 🎨 Rendering Architecture
+
+The visual system follows a **hardware-inspired design language**:
+
+```text
+Central IC
+   │
+   ├── Signal Traces
+   ├── Particle Energy
+   ├── Module Nodes
+   ├── Glow Diffusion
+   └── State Indicators
+```
+
+The interface uses:
+
+* Component-based React architecture
+* State-driven rendering
+* Particle-based visual effects
+* GPU-friendly transforms
+* Controlled animation updates
+* Responsive layout behaviour
+
+The visual elements are designed around the system metaphor rather than being purely decorative.
+
+---
+
+# 🚀 Performance Layer
+
+The portfolio includes an automatic visual degradation strategy for lower-end hardware.
+
+### When FPS drops:
+
+```text
+FPS ↓
+ │
+ ├── Reduce particle count
+ ├── Reduce glow effects
+ ├── Throttle state updates
+ ├── Simplify animations
+ └── Suspend unnecessary idle effects
+```
+
+### Optimization Techniques
+
+`requestAnimationFrame` · GPU transforms · throttled updates · reduced layout recalculation · idle animation suspension
+
+---
+
+# 🛠️ Technology Stack
+
+<div align="center">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,vite,js,html,css"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+
+<br><br>
+
+### Architecture
+
+`Component-Based UI` · `React State` · `Interactive Rendering` · `Animation Systems`
+
+<br><br>
+
+### Deployment
+
+<img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</div>
+
+---
+
+# 📂 Project Structure
+
+```text
+Pankaj_portfolio/
+│
+├── src/
+│   ├── components/
+│   ├── modules/
+│   ├── styles/
+│   └── ...
+│
+├── public/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+# 🚀 Getting Started
+
+### 1. Clone
+
+```bash
+git clone https://github.com/parcosm04/Pankaj_portfolio.git
+cd Pankaj_portfolio
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the local development URL shown by Vite.
+
+---
+
+# 🔬 Engineering Focus
+
+<div align="center">
+
+`System Architecture` · `React State Management` · `Interactive Simulation`
+`Performance Optimization` · `Hardware-Inspired UI` · `Real-Time Visual Behaviour`
+
+</div>
+
+---
+
+# 💡 Design Philosophy
+
+This project explores how **engineering concepts can become part of the interface itself**.
+
+Instead of presenting projects as static cards, the portfolio models them as components inside a larger system:
+
+```text
+Electronics Concepts
+        ↓
+System Architecture
+        ↓
+Interactive Simulation
+        ↓
+Web Implementation
+```
+
+The result is a portfolio that combines **electronics engineering, control-oriented thinking, and frontend system design**.
+
+---
+
+<div align="center">
+
+### ⚡ ENGINEERED AS A SYSTEM. BUILT AS A PORTFOLIO.
+
+`React` · `Interactive Systems` · `Electronics` · `Simulation`
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C3AED,100:FF4D6D&height=100&section=footer"/>
+
+</div>
+```
